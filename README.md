@@ -4,6 +4,6 @@ A web playtest build of Crowns at War. It holds only the compiled web export, wi
 
 Play it here: https://kenndly.github.io/crowns-at-war-playtest/
 
-- Source commit: `3efd3cb` (integration, includes the web build stack fix)
+- Source commit: `5277b40` (coins: mana shown as coins; from master cf71381, includes the web build stack fix)
 - Built with AIVERSE 3.0.0 and Emscripten 3.1.74
 - Add `?mute=1` to the URL to start without sound.
